@@ -1,0 +1,28 @@
+﻿@model WebAtividadeEntrevista.Models.ClienteBeneficiarioModel
+
+@{
+    ViewBag.Title = "Alterar Cliente";
+}
+@section scripts{
+    <script>
+        var urlPost = '@Url.Action("Alterar", "Cliente", new { area = "" })';
+        var urlPostBeneficiario = '@Url.Action("BeneficiarioIncluir", "Cliente", new { area = "" })';
+        var urlPutBeneficiario = '@Url.Action("BeneficiarioAlterar", "Cliente", new { area = "" })';
+        var urlDeleteBeneficiario = '@Url.Action("BeneficiarioExcluir", "Cliente", new { area = "" })';
+        var obj = @Html.Raw(Json.Encode(Model.Cliente));
+        var beneficiarios = @Html.Raw(Json.Encode(Model.Beneficiarios));
+        var urlRetorno = '@Url.Action("Index", "Cliente", new { area = "" })';
+        
+        // Debug: Log dos dados
+        console.log("obj:", obj);
+        console.log("beneficiarios:", beneficiarios);
+    </script>
+    @Scripts.Render("~/bundles/altClientes")
+}
+<h2>@Html.Raw(ViewBag.Title)</h2>
+
+@using (Html.BeginForm("Alterar", "Cliente", FormMethod.Post, new { id = "formCadastro" }))
+{
+    <input type="hidden" id="Id" name="Id" value="@(Model.Cliente != null ? Model.Cliente.Id : 0)" />
+    @Html.Partial("Forms")
+}

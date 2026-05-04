@@ -1,0 +1,113 @@
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\FI.WebAtividadeEntrevista.dll.config
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\FI.WebAtividadeEntrevista.dll
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\FI.WebAtividadeEntrevista.pdb
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\Antlr3.Runtime.dll
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\FI.AtividadeEntrevista.dll
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\Newtonsoft.Json.dll
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.Helpers.dll
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.Mvc.dll
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.Optimization.dll
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.Razor.dll
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.WebPages.Deployment.dll
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.WebPages.dll
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.WebPages.Razor.dll
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\WebGrease.dll
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\FI.AtividadeEntrevista.pdb
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.Helpers.xml
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.Mvc.xml
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.Optimization.xml
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.Razor.xml
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.WebPages.xml
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.WebPages.Deployment.xml
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.WebPages.Razor.xml
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\Newtonsoft.Json.xml
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\Antlr3.Runtime.pdb
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\obj\Debug\FI.WebAtividadeEntrevista.csproj.AssemblyReference.cache
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\obj\Debug\FI.WebAtividadeEntrevista.csproj.CoreCompileInputs.cache
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\obj\Debug\FI.WebAt.CEBAAAF9.Up2Date
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\obj\Debug\FI.WebAtividadeEntrevista.dll
+C:\Users\rafae\OneDrive\Área de Trabalho\TESTE DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\obj\Debug\FI.WebAtividadeEntrevista.pdb
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\FI.WebAtividadeEntrevista.dll.config
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\FI.WebAtividadeEntrevista.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\FI.WebAtividadeEntrevista.pdb
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\csc.exe
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\csc.exe.config
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\csc.rsp
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\csi.exe
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\csi.exe.config
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\csi.rsp
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\Microsoft.Managed.Core.targets
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.AppContext.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.Collections.Immutable.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.Console.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.Globalization.Calendars.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.IO.Compression.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.IO.FileSystem.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.Net.Http.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.Net.Sockets.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.Reflection.Metadata.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.ValueTuple.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.Xml.XmlDocument.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.Xml.XPath.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\vbc.exe
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\vbc.exe.config
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\vbc.rsp
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\VBCSCompiler.exe
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\roslyn\VBCSCompiler.exe.config
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\Antlr3.Runtime.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\FI.AtividadeEntrevista.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\Microsoft.Web.Infrastructure.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\Newtonsoft.Json.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.Helpers.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.Mvc.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.Optimization.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.Razor.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.WebPages.Deployment.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.WebPages.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.WebPages.Razor.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\WebGrease.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\FI.AtividadeEntrevista.pdb
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.Helpers.xml
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.Mvc.xml
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.Optimization.xml
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.Razor.xml
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.WebPages.xml
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.WebPages.Deployment.xml
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\System.Web.WebPages.Razor.xml
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\Newtonsoft.Json.xml
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\Antlr3.Runtime.pdb
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\obj\Debug\FI.WebAtividadeEntrevista.csproj.AssemblyReference.cache
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\obj\Debug\FI.WebAtividadeEntrevista.csproj.CoreCompileInputs.cache
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\obj\Debug\FI.WebAt.CEBAAAF9.Up2Date
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\obj\Debug\FI.WebAtividadeEntrevista.dll
+C:\DEV\FI.WebAtividadeEntrevista\FI.WebAtividadeEntrevista\obj\Debug\FI.WebAtividadeEntrevista.pdb
